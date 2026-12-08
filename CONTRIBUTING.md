@@ -48,5 +48,5 @@ protected — you never push branches to this repository directly.
   Stuck is normal; silent is not.
 
 The full guidelines, PR/issue templates, and the repository-split plan live
-in the main repository: <https://github.com/jyjh/lts> and
-<https://jyjh.github.io/lts/repo-split/>.
+in the main repository: <https://github.com/nusfsae/lts> and
+the documentation site (<https://nusfsae.github.io/docs/lts/>, including the [Repository Split Plan](https://nusfsae.github.io/docs/lts/workflow-governance/decision-log/)).

@@ -45,5 +45,14 @@ the package folder, so it works standalone and mounted alike.
   interfaces, and the `PowertrainState` property names feeding the
   motor/pack telemetry channels. Renaming any of them is a **contract
   change** — see "Changing the contract" on the
-  [Contracts page](https://jyjh.github.io/lts/contracts/).
-- Details: <https://jyjh.github.io/lts/repo-split/>
+  [Contracts page](https://nusfsae.github.io/docs/lts/repos-contracts/contracts/).
+- Details: <https://nusfsae.github.io/docs/lts/workflow-governance/decision-log/>
+
+## Documentation
+
+All LTS documentation lives at <https://nusfsae.github.io/docs/lts/> (source: [`nusfsae/docs`](https://github.com/nusfsae/docs)):
+
+- [Powertrain component page](https://nusfsae.github.io/docs/lts/main-simulation/components/powertrain/)
+- [Component Contracts](https://nusfsae.github.io/docs/lts/repos-contracts/contracts/)
+- [Repositories & Sync](https://nusfsae.github.io/docs/lts/repos-contracts/repos/)
+- [Repository Split Plan & Decision Log](https://nusfsae.github.io/docs/lts/workflow-governance/decision-log/)
